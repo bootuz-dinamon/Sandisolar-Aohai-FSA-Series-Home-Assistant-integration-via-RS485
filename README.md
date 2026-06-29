@@ -1,8 +1,7 @@
 # Sandisolar-Aohai-FSA-Series-Home-Assistant-integration-via-RS485
 Sandisolar Aohai FSA Series Home Assistant integration via RS485
 
-
-![Sandisolar Aohai FSA-4.2K1P-BL](https://github.com/bootuz-dinamon/Sandisolar-Aohai-FSC-12K1P-BL-G3-Home-Assistant-integration-via-RS485/blob/main/SD-PRO-EU12K_1.webp)
+![Sandisolar Aohai FSA-4.2K1P-BL](https://github.com/bootuz-dinamon/Sandisolar-Aohai-FSA-Series-Home-Assistant-integration-via-RS485/blob/main/aohai.png)
 
 Source: https://bootuse.com/forum/viewtopic.php?p=25#p25
 

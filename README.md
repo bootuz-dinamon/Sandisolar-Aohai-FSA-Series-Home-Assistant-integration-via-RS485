@@ -9,7 +9,7 @@ If you have established communication with the battery via CAN, then you still h
 
 Off-grid solar inverter Sandisolar 4.2kW - https://s.click.aliexpress.com/e/_c3XpEOv3
 
-The inverter's rated output power is 4200W.
+The inverter's rated output power is 3300W from battery only, and 4200W from battery and PV.
 The inverter does not have the Neutral formation function in off-grid mode if Grounding is present.
 
 You will need an RS485-TTL adapter and an esp32 (I use an esp32c6 but the correct one).

@@ -17,6 +17,8 @@ RS485-TTL adapter power supply - 5V, connection to the inverter - only lines A a
 - RS485-TTL - https://s.click.aliexpress.com/e/_c3yN9U9d
 - esp32c6 - https://s.click.aliexpress.com/e/_c3HYdofD
 
+Or you can use Weact CAN485 - https://fas.st/xpwGa
+
 Pinout RJ45 Sandisolar Aohai FSA-4.2K1P-BL:
 BAT_NTC and GND - you can connect a 10kΩ NTC to these pins to measure battery temperature.
 If you don't need this, comment out the "Temp External NTC" sensor.
